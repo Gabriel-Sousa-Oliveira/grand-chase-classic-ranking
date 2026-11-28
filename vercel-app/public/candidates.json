@@ -6102,17 +6102,17 @@
     }
   ],
   "processing": {
-    "discovered": 593,
-    "classified": 474,
+    "discovered": 594,
+    "classified": 475,
     "timed": 265,
     "approved": 263,
     "ranked": 263,
-    "pending_manual": 208,
-    "ocr_attempted": 168,
+    "pending_manual": 209,
+    "ocr_attempted": 169,
     "ocr_matched": 68,
-    "ocr_unresolved": 100,
+    "ocr_unresolved": 101,
     "title_times": 170,
     "human_times": 37,
-    "last_updated": "2026-11-28 04:46:06"
+    "last_updated": "2026-11-28 18:58:33"
   }
 }
