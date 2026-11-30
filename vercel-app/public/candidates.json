@@ -6108,11 +6108,11 @@
     "approved": 263,
     "ranked": 263,
     "pending_manual": 210,
-    "ocr_attempted": 170,
+    "ocr_attempted": 171,
     "ocr_matched": 68,
-    "ocr_unresolved": 102,
+    "ocr_unresolved": 103,
     "title_times": 170,
     "human_times": 37,
-    "last_updated": "2026-11-29 19:16:05"
+    "last_updated": "2026-11-30 04:15:43"
   }
 }
