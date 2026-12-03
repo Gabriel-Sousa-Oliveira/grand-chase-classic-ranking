@@ -2420,6 +2420,19 @@
       "approved_at": "2026-09-16 10:10:59"
     },
     {
+      "id": 102476,
+      "character": "Mari",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 113000,
+      "player_nick": "삭제",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=bdiJAcx2b0Q",
+      "channel": "삭제",
+      "published_at": "2026-12-02T19:48:40Z",
+      "approved_at": "2026-12-03 13:25:53"
+    },
+    {
       "id": 25436,
       "character": "Mari",
       "category": "void_taint",
@@ -6112,20 +6125,33 @@
       "channel": "user000",
       "published_at": "2026-12-01T01:08:37Z",
       "approved_at": "2026-12-02 09:00:46"
+    },
+    {
+      "id": 102476,
+      "character": "Mari",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 113000,
+      "player_nick": "삭제",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=bdiJAcx2b0Q",
+      "channel": "삭제",
+      "published_at": "2026-12-02T19:48:40Z",
+      "approved_at": "2026-12-03 13:25:53"
     }
   ],
   "processing": {
-    "discovered": 599,
-    "classified": 479,
-    "timed": 266,
-    "approved": 264,
-    "ranked": 264,
+    "discovered": 600,
+    "classified": 480,
+    "timed": 267,
+    "approved": 265,
+    "ranked": 265,
     "pending_manual": 213,
-    "ocr_attempted": 171,
+    "ocr_attempted": 173,
     "ocr_matched": 68,
-    "ocr_unresolved": 103,
-    "title_times": 171,
+    "ocr_unresolved": 105,
+    "title_times": 172,
     "human_times": 38,
-    "last_updated": "2026-12-02 09:02:03"
+    "last_updated": "2026-12-03 13:26:48"
   }
 }
