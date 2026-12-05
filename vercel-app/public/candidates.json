@@ -6141,17 +6141,17 @@
     }
   ],
   "processing": {
-    "discovered": 600,
-    "classified": 480,
+    "discovered": 601,
+    "classified": 481,
     "timed": 267,
     "approved": 265,
     "ranked": 265,
-    "pending_manual": 213,
+    "pending_manual": 214,
     "ocr_attempted": 173,
     "ocr_matched": 68,
     "ocr_unresolved": 105,
     "title_times": 172,
     "human_times": 38,
-    "last_updated": "2026-12-04 11:34:10"
+    "last_updated": "2026-12-05 04:23:46"
   }
 }
