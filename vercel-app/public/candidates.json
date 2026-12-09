@@ -2420,6 +2420,19 @@
       "approved_at": "2026-09-16 10:10:59"
     },
     {
+      "id": 108183,
+      "character": "Lire",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 131000,
+      "player_nick": "Lire활",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=hwJEf9tOfmo",
+      "channel": "Lire활",
+      "published_at": "2026-12-08T23:44:19Z",
+      "approved_at": "2026-12-09 07:41:55"
+    },
+    {
       "id": 102476,
       "character": "Mari",
       "category": "void_taint",
@@ -6138,20 +6151,33 @@
       "channel": "삭제",
       "published_at": "2026-12-02T19:48:40Z",
       "approved_at": "2026-12-03 13:25:53"
+    },
+    {
+      "id": 108183,
+      "character": "Lire",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 131000,
+      "player_nick": "Lire활",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=hwJEf9tOfmo",
+      "channel": "Lire활",
+      "published_at": "2026-12-08T23:44:19Z",
+      "approved_at": "2026-12-09 07:41:55"
     }
   ],
   "processing": {
-    "discovered": 601,
-    "classified": 481,
-    "timed": 267,
-    "approved": 265,
-    "ranked": 265,
+    "discovered": 602,
+    "classified": 482,
+    "timed": 268,
+    "approved": 266,
+    "ranked": 266,
     "pending_manual": 214,
     "ocr_attempted": 174,
     "ocr_matched": 68,
     "ocr_unresolved": 106,
-    "title_times": 172,
+    "title_times": 173,
     "human_times": 38,
-    "last_updated": "2026-12-08 22:25:51"
+    "last_updated": "2026-12-09 07:42:57"
   }
 }
