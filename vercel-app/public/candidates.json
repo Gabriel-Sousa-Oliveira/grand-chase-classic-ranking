@@ -613,6 +613,19 @@
       "approved_at": "2026-09-10 02:51:18"
     },
     {
+      "id": 113747,
+      "character": "Veigas",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 77000,
+      "player_nick": "Adolphoenie",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=_1w49Z2T73E",
+      "channel": "Adolphoenie",
+      "published_at": "2026-12-16T09:44:36Z",
+      "approved_at": "2026-12-16 20:17:44"
+    },
+    {
       "id": 44944,
       "character": "Amy",
       "category": "void_apocalypse",
@@ -780,6 +793,19 @@
       "channel": "user000",
       "published_at": "2026-10-10T06:36:27Z",
       "approved_at": "2026-10-10 16:14:38"
+    },
+    {
+      "id": 113647,
+      "character": "Sieghart",
+      "category": "void_apocalypse",
+      "floor": 4,
+      "time_ms": 235000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=rRx3ZbrQDJI",
+      "channel": "user000",
+      "published_at": "2026-12-16T13:54:03Z",
+      "approved_at": "2026-12-16 20:17:35"
     },
     {
       "id": 1,
@@ -1536,6 +1562,19 @@
       "approved_at": "2026-09-10 01:21:09"
     },
     {
+      "id": 113748,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 50000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=-aSql6nVVb8",
+      "channel": "Borkaz",
+      "published_at": "2026-12-16T12:19:57Z",
+      "approved_at": "2026-12-16 20:17:44"
+    },
+    {
       "id": 101747,
       "character": "Sieghart",
       "category": "void_invasion",
@@ -1573,19 +1612,6 @@
       "channel": "Prolapsador",
       "published_at": "2025-10-24",
       "approved_at": "2026-09-09 17:50:38"
-    },
-    {
-      "id": 4178,
-      "character": "Sieghart",
-      "category": "void_invasion",
-      "floor": 3,
-      "time_ms": 145000,
-      "player_nick": "Borkaz",
-      "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=-Mkxw_08km4",
-      "channel": "Borkaz",
-      "published_at": "2025-02-24T09:59:57Z",
-      "approved_at": "2026-09-10 02:51:19"
     },
     {
       "id": 2268,
@@ -1768,6 +1794,19 @@
       "channel": "Borkaz",
       "published_at": "2024-08-15T08:58:18Z",
       "approved_at": "2026-09-16 10:10:54"
+    },
+    {
+      "id": 113749,
+      "character": "Veigas",
+      "category": "void_invasion",
+      "floor": 4,
+      "time_ms": 165000,
+      "player_nick": "Adolphoenie",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=Dr0HfKgEYY0",
+      "channel": "Adolphoenie",
+      "published_at": "2026-12-16T09:58:01Z",
+      "approved_at": "2026-12-16 20:17:44"
     },
     {
       "id": 22051,
@@ -6164,20 +6203,72 @@
       "channel": "Lire활",
       "published_at": "2026-12-08T23:44:19Z",
       "approved_at": "2026-12-09 07:41:55"
+    },
+    {
+      "id": 113747,
+      "character": "Veigas",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 77000,
+      "player_nick": "Adolphoenie",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=_1w49Z2T73E",
+      "channel": "Adolphoenie",
+      "published_at": "2026-12-16T09:44:36Z",
+      "approved_at": "2026-12-16 20:17:44"
+    },
+    {
+      "id": 113749,
+      "character": "Veigas",
+      "category": "void_invasion",
+      "floor": 4,
+      "time_ms": 165000,
+      "player_nick": "Adolphoenie",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=Dr0HfKgEYY0",
+      "channel": "Adolphoenie",
+      "published_at": "2026-12-16T09:58:01Z",
+      "approved_at": "2026-12-16 20:17:44"
+    },
+    {
+      "id": 113748,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 50000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=-aSql6nVVb8",
+      "channel": "Borkaz",
+      "published_at": "2026-12-16T12:19:57Z",
+      "approved_at": "2026-12-16 20:17:44"
+    },
+    {
+      "id": 113647,
+      "character": "Sieghart",
+      "category": "void_apocalypse",
+      "floor": 4,
+      "time_ms": 235000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=rRx3ZbrQDJI",
+      "channel": "user000",
+      "published_at": "2026-12-16T13:54:03Z",
+      "approved_at": "2026-12-16 20:17:35"
     }
   ],
   "processing": {
-    "discovered": 602,
-    "classified": 482,
-    "timed": 268,
-    "approved": 266,
-    "ranked": 266,
-    "pending_manual": 214,
+    "discovered": 609,
+    "classified": 489,
+    "timed": 272,
+    "approved": 270,
+    "ranked": 270,
+    "pending_manual": 217,
     "ocr_attempted": 174,
     "ocr_matched": 68,
     "ocr_unresolved": 106,
-    "title_times": 173,
+    "title_times": 177,
     "human_times": 38,
-    "last_updated": "2026-12-16 05:03:09"
+    "last_updated": "2026-12-16 20:18:08"
   }
 }
