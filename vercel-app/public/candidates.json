@@ -782,6 +782,19 @@
       "approved_at": "2026-09-09 20:49:02"
     },
     {
+      "id": 115285,
+      "character": "Sieghart",
+      "category": "void_apocalypse",
+      "floor": 3,
+      "time_ms": 123000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=Cx31IIhJS5w",
+      "channel": "Borkaz",
+      "published_at": "2026-12-17T08:47:10Z",
+      "approved_at": "2026-12-17 17:14:02"
+    },
+    {
       "id": 42880,
       "character": "Sieghart",
       "category": "void_apocalypse",
@@ -6255,20 +6268,33 @@
       "channel": "user000",
       "published_at": "2026-12-16T13:54:03Z",
       "approved_at": "2026-12-16 20:17:35"
+    },
+    {
+      "id": 115285,
+      "character": "Sieghart",
+      "category": "void_apocalypse",
+      "floor": 3,
+      "time_ms": 123000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=Cx31IIhJS5w",
+      "channel": "Borkaz",
+      "published_at": "2026-12-17T08:47:10Z",
+      "approved_at": "2026-12-17 17:14:02"
     }
   ],
   "processing": {
-    "discovered": 610,
-    "classified": 490,
-    "timed": 272,
-    "approved": 270,
-    "ranked": 270,
+    "discovered": 611,
+    "classified": 491,
+    "timed": 273,
+    "approved": 271,
+    "ranked": 271,
     "pending_manual": 218,
-    "ocr_attempted": 177,
+    "ocr_attempted": 178,
     "ocr_matched": 68,
-    "ocr_unresolved": 109,
-    "title_times": 177,
+    "ocr_unresolved": 110,
+    "title_times": 178,
     "human_times": 38,
-    "last_updated": "2026-12-17 03:16:55"
+    "last_updated": "2026-12-17 17:14:48"
   }
 }
