@@ -6258,17 +6258,17 @@
     }
   ],
   "processing": {
-    "discovered": 609,
-    "classified": 489,
+    "discovered": 610,
+    "classified": 490,
     "timed": 272,
     "approved": 270,
     "ranked": 270,
-    "pending_manual": 217,
-    "ocr_attempted": 174,
+    "pending_manual": 218,
+    "ocr_attempted": 177,
     "ocr_matched": 68,
-    "ocr_unresolved": 106,
+    "ocr_unresolved": 109,
     "title_times": 177,
     "human_times": 38,
-    "last_updated": "2026-12-16 20:18:08"
+    "last_updated": "2026-12-17 03:16:55"
   }
 }
