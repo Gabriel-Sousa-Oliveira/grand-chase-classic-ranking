@@ -301,17 +301,17 @@
       "approved_at": "2026-09-10 02:51:18"
     },
     {
-      "id": 38394,
+      "id": 116725,
       "character": "Sieghart",
       "category": "duel_4",
       "floor": 0,
-      "time_ms": 62000,
+      "time_ms": 37000,
       "player_nick": "user000",
       "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=jqaG3mIPVFI",
+      "video_url": "https://www.youtube.com/watch?v=m0p6L8X3cR0",
       "channel": "user000",
-      "published_at": "2026-10-05T04:18:15Z",
-      "approved_at": "2026-10-05 16:18:24"
+      "published_at": "2026-12-18T05:00:48Z",
+      "approved_at": "2026-12-18 16:46:37"
     },
     {
       "id": 4166,
@@ -587,6 +587,19 @@
       "approved_at": "2026-09-10 02:51:18"
     },
     {
+      "id": 116829,
+      "character": "Sieghart",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 67000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=9iLmquw0Xn8",
+      "channel": "Borkaz",
+      "published_at": "2026-12-18T09:17:52Z",
+      "approved_at": "2026-12-18 16:46:57"
+    },
+    {
       "id": 43173,
       "character": "Sieghart",
       "category": "tower_of_disappearance",
@@ -598,19 +611,6 @@
       "channel": "user000",
       "published_at": "2026-10-11T00:01:16Z",
       "approved_at": "2026-10-11 01:53:56"
-    },
-    {
-      "id": 4173,
-      "character": "Sieghart",
-      "category": "tower_of_disappearance",
-      "floor": 0,
-      "time_ms": 460000,
-      "player_nick": "Borkaz",
-      "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=GLncPP2BpDA",
-      "channel": "Borkaz",
-      "published_at": "2024-01-09T10:17:01Z",
-      "approved_at": "2026-09-10 02:51:18"
     },
     {
       "id": 113747,
@@ -1601,6 +1601,19 @@
       "approved_at": "2026-12-02 09:00:46"
     },
     {
+      "id": 116830,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 74000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=dwc09zGflqw",
+      "channel": "Imortal98",
+      "published_at": "2026-12-18T15:17:36Z",
+      "approved_at": "2026-12-18 16:46:57"
+    },
+    {
       "id": 2269,
       "character": "Sieghart",
       "category": "void_invasion",
@@ -1625,19 +1638,6 @@
       "channel": "Prolapsador",
       "published_at": "2025-10-24",
       "approved_at": "2026-09-09 17:50:38"
-    },
-    {
-      "id": 2268,
-      "character": "Sieghart",
-      "category": "void_invasion",
-      "floor": 3,
-      "time_ms": 450000,
-      "player_nick": "Imortal98",
-      "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=tBguR59xbBU",
-      "channel": "Imortal98",
-      "published_at": "2026-06-07T22:51:29Z",
-      "approved_at": "2026-09-10 01:18:20"
     },
     {
       "id": 16448,
@@ -2171,6 +2171,19 @@
       "channel": "LimeLimonada",
       "published_at": "2026-03-31",
       "approved_at": "2026-09-09 17:50:38"
+    },
+    {
+      "id": 116831,
+      "character": "Lire",
+      "category": "void_nightmare",
+      "floor": 4,
+      "time_ms": 200000,
+      "player_nick": "Lire활",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=VGKM2Fd9jJ0",
+      "channel": "Lire활",
+      "published_at": "2026-12-18T02:20:24Z",
+      "approved_at": "2026-12-18 16:46:57"
     },
     {
       "id": 4181,
@@ -6281,20 +6294,72 @@
       "channel": "Borkaz",
       "published_at": "2026-12-17T08:47:10Z",
       "approved_at": "2026-12-17 17:14:02"
+    },
+    {
+      "id": 116831,
+      "character": "Lire",
+      "category": "void_nightmare",
+      "floor": 4,
+      "time_ms": 200000,
+      "player_nick": "Lire활",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=VGKM2Fd9jJ0",
+      "channel": "Lire활",
+      "published_at": "2026-12-18T02:20:24Z",
+      "approved_at": "2026-12-18 16:46:57"
+    },
+    {
+      "id": 116725,
+      "character": "Sieghart",
+      "category": "duel_4",
+      "floor": 0,
+      "time_ms": 37000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=m0p6L8X3cR0",
+      "channel": "user000",
+      "published_at": "2026-12-18T05:00:48Z",
+      "approved_at": "2026-12-18 16:46:37"
+    },
+    {
+      "id": 116829,
+      "character": "Sieghart",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 67000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=9iLmquw0Xn8",
+      "channel": "Borkaz",
+      "published_at": "2026-12-18T09:17:52Z",
+      "approved_at": "2026-12-18 16:46:57"
+    },
+    {
+      "id": 116830,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 74000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=dwc09zGflqw",
+      "channel": "Imortal98",
+      "published_at": "2026-12-18T15:17:36Z",
+      "approved_at": "2026-12-18 16:46:57"
     }
   ],
   "processing": {
-    "discovered": 611,
-    "classified": 491,
-    "timed": 273,
-    "approved": 271,
-    "ranked": 271,
-    "pending_manual": 218,
+    "discovered": 616,
+    "classified": 495,
+    "timed": 277,
+    "approved": 275,
+    "ranked": 275,
+    "pending_manual": 219,
     "ocr_attempted": 178,
     "ocr_matched": 68,
     "ocr_unresolved": 110,
-    "title_times": 178,
+    "title_times": 182,
     "human_times": 38,
-    "last_updated": "2026-12-18 02:21:35"
+    "last_updated": "2026-12-18 16:47:50"
   }
 }
