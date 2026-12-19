@@ -314,17 +314,17 @@
       "approved_at": "2026-12-18 16:46:37"
     },
     {
-      "id": 4166,
+      "id": 118402,
       "character": "Sieghart",
       "category": "duel_4",
       "floor": 0,
-      "time_ms": 118000,
+      "time_ms": 39000,
       "player_nick": "Borkaz",
       "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=B8phWgnjSrk",
+      "video_url": "https://www.youtube.com/watch?v=t4I5c7YHyA8",
       "channel": "Borkaz",
-      "published_at": "2025-03-03T10:00:32Z",
-      "approved_at": "2026-09-10 02:51:18"
+      "published_at": "2026-12-19T09:56:33Z",
+      "approved_at": "2026-12-19 15:54:39"
     },
     {
       "id": 16170,
@@ -6346,20 +6346,33 @@
       "channel": "Imortal98",
       "published_at": "2026-12-18T15:17:36Z",
       "approved_at": "2026-12-18 16:46:57"
+    },
+    {
+      "id": 118402,
+      "character": "Sieghart",
+      "category": "duel_4",
+      "floor": 0,
+      "time_ms": 39000,
+      "player_nick": "Borkaz",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=t4I5c7YHyA8",
+      "channel": "Borkaz",
+      "published_at": "2026-12-19T09:56:33Z",
+      "approved_at": "2026-12-19 15:54:39"
     }
   ],
   "processing": {
-    "discovered": 617,
-    "classified": 496,
-    "timed": 277,
-    "approved": 275,
-    "ranked": 275,
-    "pending_manual": 220,
-    "ocr_attempted": 179,
+    "discovered": 620,
+    "classified": 498,
+    "timed": 278,
+    "approved": 276,
+    "ranked": 276,
+    "pending_manual": 222,
+    "ocr_attempted": 180,
     "ocr_matched": 68,
-    "ocr_unresolved": 111,
-    "title_times": 182,
-    "human_times": 38,
-    "last_updated": "2026-12-19 02:11:32"
+    "ocr_unresolved": 112,
+    "title_times": 183,
+    "human_times": 39,
+    "last_updated": "2026-12-19 15:55:04"
   }
 }
