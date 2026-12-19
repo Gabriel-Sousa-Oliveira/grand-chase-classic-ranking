@@ -6349,17 +6349,17 @@
     }
   ],
   "processing": {
-    "discovered": 616,
-    "classified": 495,
+    "discovered": 617,
+    "classified": 496,
     "timed": 277,
     "approved": 275,
     "ranked": 275,
-    "pending_manual": 219,
-    "ocr_attempted": 178,
+    "pending_manual": 220,
+    "ocr_attempted": 179,
     "ocr_matched": 68,
-    "ocr_unresolved": 110,
+    "ocr_unresolved": 111,
     "title_times": 182,
     "human_times": 38,
-    "last_updated": "2026-12-18 16:47:50"
+    "last_updated": "2026-12-19 02:11:32"
   }
 }
