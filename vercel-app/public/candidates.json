@@ -6368,11 +6368,11 @@
     "approved": 276,
     "ranked": 276,
     "pending_manual": 225,
-    "ocr_attempted": 181,
+    "ocr_attempted": 183,
     "ocr_matched": 68,
-    "ocr_unresolved": 113,
+    "ocr_unresolved": 115,
     "title_times": 183,
     "human_times": 40,
-    "last_updated": "2026-12-20 16:10:31"
+    "last_updated": "2026-12-21 02:06:16"
   }
 }
