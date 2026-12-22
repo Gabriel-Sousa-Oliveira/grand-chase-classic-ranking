@@ -1575,6 +1575,19 @@
       "approved_at": "2026-09-10 01:21:09"
     },
     {
+      "id": 122117,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 36000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=9hEKARQ3uY4",
+      "channel": "user000",
+      "published_at": "2026-12-21T21:55:25Z",
+      "approved_at": "2026-12-22 03:56:19"
+    },
+    {
       "id": 113748,
       "character": "Sieghart",
       "category": "void_invasion",
@@ -1586,19 +1599,6 @@
       "channel": "Borkaz",
       "published_at": "2026-12-16T12:19:57Z",
       "approved_at": "2026-12-16 20:17:44"
-    },
-    {
-      "id": 101747,
-      "character": "Sieghart",
-      "category": "void_invasion",
-      "floor": 3,
-      "time_ms": 53000,
-      "player_nick": "user000",
-      "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=JSSG-xleEo0",
-      "channel": "user000",
-      "published_at": "2026-12-01T01:08:37Z",
-      "approved_at": "2026-12-02 09:00:46"
     },
     {
       "id": 116830,
@@ -6359,20 +6359,33 @@
       "channel": "Borkaz",
       "published_at": "2026-12-19T09:56:33Z",
       "approved_at": "2026-12-19 15:54:39"
+    },
+    {
+      "id": 122117,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 3,
+      "time_ms": 36000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=9hEKARQ3uY4",
+      "channel": "user000",
+      "published_at": "2026-12-21T21:55:25Z",
+      "approved_at": "2026-12-22 03:56:19"
     }
   ],
   "processing": {
-    "discovered": 624,
-    "classified": 501,
-    "timed": 278,
-    "approved": 276,
-    "ranked": 276,
+    "discovered": 625,
+    "classified": 502,
+    "timed": 279,
+    "approved": 277,
+    "ranked": 277,
     "pending_manual": 226,
-    "ocr_attempted": 183,
+    "ocr_attempted": 184,
     "ocr_matched": 68,
-    "ocr_unresolved": 115,
-    "title_times": 183,
+    "ocr_unresolved": 116,
+    "title_times": 184,
     "human_times": 40,
-    "last_updated": "2026-12-21 20:16:08"
+    "last_updated": "2026-12-22 03:57:24"
   }
 }
