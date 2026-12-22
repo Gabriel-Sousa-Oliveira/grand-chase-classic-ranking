@@ -1796,6 +1796,19 @@
       "approved_at": "2026-10-23 21:38:06"
     },
     {
+      "id": 122788,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 4,
+      "time_ms": 52000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=8VG1xc5w9kA",
+      "channel": "user000",
+      "published_at": "2026-12-22T17:40:12Z",
+      "approved_at": "2026-12-22 17:58:43"
+    },
+    {
       "id": 22050,
       "character": "Uno",
       "category": "void_invasion",
@@ -6372,20 +6385,33 @@
       "channel": "user000",
       "published_at": "2026-12-21T21:55:25Z",
       "approved_at": "2026-12-22 03:56:19"
+    },
+    {
+      "id": 122788,
+      "character": "Sieghart",
+      "category": "void_invasion",
+      "floor": 4,
+      "time_ms": 52000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=8VG1xc5w9kA",
+      "channel": "user000",
+      "published_at": "2026-12-22T17:40:12Z",
+      "approved_at": "2026-12-22 17:58:43"
     }
   ],
   "processing": {
-    "discovered": 625,
-    "classified": 502,
-    "timed": 279,
-    "approved": 277,
-    "ranked": 277,
-    "pending_manual": 226,
+    "discovered": 627,
+    "classified": 504,
+    "timed": 280,
+    "approved": 278,
+    "ranked": 278,
+    "pending_manual": 227,
     "ocr_attempted": 184,
     "ocr_matched": 68,
     "ocr_unresolved": 116,
-    "title_times": 184,
+    "title_times": 185,
     "human_times": 40,
-    "last_updated": "2026-12-22 03:57:24"
+    "last_updated": "2026-12-22 18:00:11"
   }
 }
