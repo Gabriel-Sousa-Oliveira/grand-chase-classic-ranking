@@ -587,6 +587,19 @@
       "approved_at": "2026-09-10 02:51:18"
     },
     {
+      "id": 123462,
+      "character": "Sieghart",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 58000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=HakKt2HZWEE",
+      "channel": "user000",
+      "published_at": "2026-12-22T19:54:04Z",
+      "approved_at": "2026-12-23 03:20:17"
+    },
+    {
       "id": 116829,
       "character": "Sieghart",
       "category": "tower_of_disappearance",
@@ -598,19 +611,6 @@
       "channel": "Borkaz",
       "published_at": "2026-12-18T09:17:52Z",
       "approved_at": "2026-12-18 16:46:57"
-    },
-    {
-      "id": 43173,
-      "character": "Sieghart",
-      "category": "tower_of_disappearance",
-      "floor": 0,
-      "time_ms": 94000,
-      "player_nick": "user000",
-      "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=cWNIQi0rN00",
-      "channel": "user000",
-      "published_at": "2026-10-11T00:01:16Z",
-      "approved_at": "2026-10-11 01:53:56"
     },
     {
       "id": 113747,
@@ -6398,20 +6398,33 @@
       "channel": "user000",
       "published_at": "2026-12-22T17:40:12Z",
       "approved_at": "2026-12-22 17:58:43"
+    },
+    {
+      "id": 123462,
+      "character": "Sieghart",
+      "category": "tower_of_disappearance",
+      "floor": 0,
+      "time_ms": 58000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=HakKt2HZWEE",
+      "channel": "user000",
+      "published_at": "2026-12-22T19:54:04Z",
+      "approved_at": "2026-12-23 03:20:17"
     }
   ],
   "processing": {
-    "discovered": 627,
-    "classified": 504,
-    "timed": 280,
-    "approved": 278,
-    "ranked": 278,
+    "discovered": 628,
+    "classified": 505,
+    "timed": 281,
+    "approved": 279,
+    "ranked": 279,
     "pending_manual": 227,
-    "ocr_attempted": 184,
+    "ocr_attempted": 185,
     "ocr_matched": 68,
-    "ocr_unresolved": 116,
-    "title_times": 185,
+    "ocr_unresolved": 117,
+    "title_times": 186,
     "human_times": 40,
-    "last_updated": "2026-12-22 18:00:11"
+    "last_updated": "2026-12-23 03:21:45"
   }
 }
