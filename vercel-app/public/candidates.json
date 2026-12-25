@@ -2654,6 +2654,19 @@
       "approved_at": "2026-09-09 17:50:38"
     },
     {
+      "id": 127102,
+      "character": "Sieghart",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 153000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=J627USnB8wY",
+      "channel": "Imortal98",
+      "published_at": "2026-12-25T13:31:51Z",
+      "approved_at": "2026-12-25 17:45:34"
+    },
+    {
       "id": 71,
       "character": "Sieghart",
       "category": "void_taint",
@@ -6437,20 +6450,33 @@
       "channel": "IH代練_smalln",
       "published_at": "2026-12-23T15:50:10Z",
       "approved_at": "2026-12-23 17:54:28"
+    },
+    {
+      "id": 127102,
+      "character": "Sieghart",
+      "category": "void_taint",
+      "floor": 3,
+      "time_ms": 153000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=J627USnB8wY",
+      "channel": "Imortal98",
+      "published_at": "2026-12-25T13:31:51Z",
+      "approved_at": "2026-12-25 17:45:34"
     }
   ],
   "processing": {
-    "discovered": 631,
-    "classified": 508,
-    "timed": 282,
-    "approved": 280,
-    "ranked": 280,
+    "discovered": 632,
+    "classified": 509,
+    "timed": 283,
+    "approved": 281,
+    "ranked": 281,
     "pending_manual": 229,
     "ocr_attempted": 187,
     "ocr_matched": 68,
     "ocr_unresolved": 119,
-    "title_times": 187,
+    "title_times": 188,
     "human_times": 40,
-    "last_updated": "2026-12-25 03:07:30"
+    "last_updated": "2026-12-25 17:46:41"
   }
 }
