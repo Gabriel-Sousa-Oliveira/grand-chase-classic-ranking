@@ -6492,17 +6492,17 @@
     }
   ],
   "processing": {
-    "discovered": 633,
+    "discovered": 635,
     "classified": 510,
     "timed": 284,
     "approved": 282,
     "ranked": 282,
-    "pending_manual": 229,
+    "pending_manual": 231,
     "ocr_attempted": 187,
     "ocr_matched": 68,
     "ocr_unresolved": 119,
     "title_times": 189,
     "human_times": 40,
-    "last_updated": "2026-12-27 02:35:41"
+    "last_updated": "2026-12-27 17:24:46"
   }
 }
