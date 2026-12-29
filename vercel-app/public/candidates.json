@@ -795,17 +795,17 @@
       "approved_at": "2026-12-17 17:14:02"
     },
     {
-      "id": 42880,
+      "id": 132390,
       "character": "Sieghart",
       "category": "void_apocalypse",
       "floor": 3,
-      "time_ms": 157000,
+      "time_ms": 137000,
       "player_nick": "user000",
       "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=r2lplGmHJNU",
+      "video_url": "https://www.youtube.com/watch?v=JkCDQd4xfsA",
       "channel": "user000",
-      "published_at": "2026-10-10T06:36:27Z",
-      "approved_at": "2026-10-10 16:14:38"
+      "published_at": "2026-12-29T01:59:07Z",
+      "approved_at": "2026-12-29 04:39:10"
     },
     {
       "id": 113647,
@@ -6489,20 +6489,33 @@
       "channel": "user000",
       "published_at": "2026-12-26T03:02:12Z",
       "approved_at": "2026-12-26 16:51:37"
+    },
+    {
+      "id": 132390,
+      "character": "Sieghart",
+      "category": "void_apocalypse",
+      "floor": 3,
+      "time_ms": 137000,
+      "player_nick": "user000",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=JkCDQd4xfsA",
+      "channel": "user000",
+      "published_at": "2026-12-29T01:59:07Z",
+      "approved_at": "2026-12-29 04:39:10"
     }
   ],
   "processing": {
-    "discovered": 635,
-    "classified": 510,
-    "timed": 284,
-    "approved": 282,
-    "ranked": 282,
+    "discovered": 636,
+    "classified": 511,
+    "timed": 285,
+    "approved": 283,
+    "ranked": 283,
     "pending_manual": 231,
     "ocr_attempted": 189,
     "ocr_matched": 68,
     "ocr_unresolved": 121,
-    "title_times": 189,
+    "title_times": 190,
     "human_times": 40,
-    "last_updated": "2026-12-28 21:31:53"
+    "last_updated": "2026-12-29 04:40:15"
   }
 }
