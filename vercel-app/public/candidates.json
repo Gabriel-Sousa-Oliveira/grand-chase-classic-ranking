@@ -1952,6 +1952,19 @@
       "approved_at": "2026-09-16 10:10:58"
     },
     {
+      "id": 135143,
+      "character": "Sieghart",
+      "category": "void_nightmare",
+      "floor": 3,
+      "time_ms": 150000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=hlYXnSUZprE",
+      "channel": "Imortal98",
+      "published_at": "2026-12-30T20:59:10Z",
+      "approved_at": "2026-12-31 03:42:27"
+    },
+    {
       "id": 22064,
       "character": "Sieghart",
       "category": "void_nightmare",
@@ -6502,20 +6515,33 @@
       "channel": "user000",
       "published_at": "2026-12-29T01:59:07Z",
       "approved_at": "2026-12-29 04:39:10"
+    },
+    {
+      "id": 135143,
+      "character": "Sieghart",
+      "category": "void_nightmare",
+      "floor": 3,
+      "time_ms": 150000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=hlYXnSUZprE",
+      "channel": "Imortal98",
+      "published_at": "2026-12-30T20:59:10Z",
+      "approved_at": "2026-12-31 03:42:27"
     }
   ],
   "processing": {
-    "discovered": 636,
-    "classified": 511,
-    "timed": 285,
-    "approved": 283,
-    "ranked": 283,
+    "discovered": 637,
+    "classified": 512,
+    "timed": 286,
+    "approved": 284,
+    "ranked": 284,
     "pending_manual": 231,
     "ocr_attempted": 189,
     "ocr_matched": 68,
     "ocr_unresolved": 121,
-    "title_times": 190,
+    "title_times": 191,
     "human_times": 40,
-    "last_updated": "2026-12-30 18:27:38"
+    "last_updated": "2026-12-31 03:43:39"
   }
 }
