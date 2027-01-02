@@ -1952,17 +1952,17 @@
       "approved_at": "2026-09-16 10:10:58"
     },
     {
-      "id": 135143,
+      "id": 137908,
       "character": "Sieghart",
       "category": "void_nightmare",
       "floor": 3,
-      "time_ms": 150000,
+      "time_ms": 142000,
       "player_nick": "Imortal98",
       "era_key": "current",
-      "video_url": "https://www.youtube.com/watch?v=hlYXnSUZprE",
+      "video_url": "https://www.youtube.com/watch?v=WdiPRqI6uMs",
       "channel": "Imortal98",
-      "published_at": "2026-12-30T20:59:10Z",
-      "approved_at": "2026-12-31 03:42:27"
+      "published_at": "2027-01-02T00:19:00Z",
+      "approved_at": "2027-01-02 03:30:18"
     },
     {
       "id": 22064,
@@ -6528,20 +6528,33 @@
       "channel": "Imortal98",
       "published_at": "2026-12-30T20:59:10Z",
       "approved_at": "2026-12-31 03:42:27"
+    },
+    {
+      "id": 137908,
+      "character": "Sieghart",
+      "category": "void_nightmare",
+      "floor": 3,
+      "time_ms": 142000,
+      "player_nick": "Imortal98",
+      "era_key": "current",
+      "video_url": "https://www.youtube.com/watch?v=WdiPRqI6uMs",
+      "channel": "Imortal98",
+      "published_at": "2027-01-02T00:19:00Z",
+      "approved_at": "2027-01-02 03:30:18"
     }
   ],
   "processing": {
-    "discovered": 637,
-    "classified": 512,
-    "timed": 286,
-    "approved": 284,
-    "ranked": 284,
+    "discovered": 638,
+    "classified": 513,
+    "timed": 287,
+    "approved": 285,
+    "ranked": 285,
     "pending_manual": 231,
     "ocr_attempted": 189,
     "ocr_matched": 68,
     "ocr_unresolved": 121,
-    "title_times": 191,
+    "title_times": 192,
     "human_times": 40,
-    "last_updated": "2027-01-01 18:53:21"
+    "last_updated": "2027-01-02 03:31:47"
   }
 }
